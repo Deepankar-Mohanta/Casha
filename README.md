@@ -8,9 +8,10 @@
 Campuses and large events generate massive amounts of edible surplus food alongside reusable event materials (stationery, banners, props, electronics, and decor) that end up discarded due to the lack of a unified, time-sensitive redistribution network.
 
 ## Our Solution
-**SharePlate / Casha** operates on a dual-track redistribution model:
-1. **SharePlate (Perishable Food Track):** Connects campus messes, hostels, and event caterers with nearby NGOs, shelter homes, and student volunteers in real time before spoilage occurs.
-2. **Casha (Non-Perishable & Event Surplus Track):** Enables student clubs, departments, and event organizers to list, claim, and reuse leftover event materials and campus supplies.
+**Casha** operates on a dual-track redistribution model:
+**Casha (Perishable Food, Non-Perishable & Event Surplus Track):** 
+1. Connects campus messes, hostels, and event caterers with nearby NGOs, shelter homes, and student volunteers in real time before spoilage occurs.
+2. Enables student clubs, departments, and event organizers to list, claim, and reuse leftover event materials and campus supplies.
 
 ## Key Features & X-Factor
 - **Smart Proximity & Expiry Routing:** Prioritizes pickups based on food shelf-life, distance, and volunteer/NGO capacity.
